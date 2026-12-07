@@ -148,7 +148,7 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="174"/>
         <source>The error log will be uploaded automatically with the feedback. We cannot improve without your feedback</source>
-        <translation>Felloggen laddas upp automatiskt tillsammans med din återkoppling. Utan den kan vi inte förbättra programmet</translation>
+        <translation>Felloggen laddas upp automatiskt tillsammans med din återkoppling. Vi behöver din återkoppling för att kunna förbättra programmet.</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="175"/>
