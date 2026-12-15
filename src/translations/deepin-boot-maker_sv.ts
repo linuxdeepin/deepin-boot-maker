@@ -158,7 +158,7 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="198"/>
         <source>After-Sale Services</source>
-        <translation>Eftermarknadstjänster</translation>
+        <translation>Eftermarknadsservice</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="213"/>
