@@ -6,17 +6,17 @@
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="20"/>
         <source>Disk Format Error: Please reformat it or disable &quot;Auto scan USB storage devices&quot; in Security Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Fejl i diskformat: Gendan det eller deaktivér "Auto scan USB storage devices" i Sikkerhedscenter</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="23"/>
         <source>Disk Format Error: Please reformat it</source>
-        <translation type="unfinished"></translation>
+        <translation>Fejl i diskformat: Gendan det</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="28"/>
         <source>Insufficient disk Space: Ensure that the disk has enough free space</source>
-        <translation type="unfinished"></translation>
+        <translation>Utiliseringsplads er utilstrækkelig: Sørg for, at disken har nok ledig plads</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="31"/>
@@ -39,7 +39,7 @@
     <message>
         <location filename="../app/bmwindow.cpp" line="62"/>
         <source>Boot Maker is a simple tool to write system image files into USB flash drives and other media.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boot Maker er et simpelt værktøj til at skrive systembilleder til USB-stick og andre medier.</translation>
     </message>
     <message>
         <location filename="../app/bmwindow.cpp" line="64"/>
@@ -107,7 +107,7 @@
         <location filename="../app/view/progressview.cpp" line="68"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Annuller</translation>
+        <translation>Annuller</translation>
     </message>
 </context>
 <context>
@@ -146,7 +146,7 @@
         <location filename="../app/view/resultview.cpp" line="78"/>
         <source>Done</source>
         <comment>button</comment>
-        <translation type="unfinished">Færdig</translation>
+        <translation>Færdig</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="152"/>
@@ -161,13 +161,13 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="176"/>
         <source>After-Sale Services</source>
-        <translation type="unfinished"></translation>
+        <translation>Tjenester efter salget</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="189"/>
         <source>Close</source>
         <comment>button</comment>
-        <translation type="unfinished">Luk</translation>
+        <translation>Luk</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="197"/>
@@ -188,12 +188,12 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="75"/>
         <source>Select a partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Vælg en partition</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="100"/>
         <source>Format the partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Formatér partitionen</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="154"/>
@@ -203,35 +203,35 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="215"/>
         <source>Formatting will erase all data on the partition, but can increase the success rate, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Formatering vil slette alle data på partitionen, men kan øge succeschansen. Bekræft venligst før du fortsætter.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Du har valgt ISO-billedet på denne USB-stick. Formatering vil slette alle dine filer. Vælg venligst billedfilen igen eller annullér formateringen.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="353"/>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished">OK</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Formatting the partition will overwrite all data, please have a backup before proceeding.</source>
-        <translation type="unfinished"></translation>
+        <translation>Formatering af partitionen vil overskrive alle data. Venligst have en sikkerhedskopi inden du fortsætter.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Annuller</translation>
+        <translation>Annuller</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="376"/>
         <source>Disk Format Error: Please format the partition with FAT32</source>
-        <translation type="unfinished"></translation>
+        <translation>Fejl i diskformat: Gendan partitionen med FAT32</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="137"/>
@@ -242,13 +242,13 @@
         <location filename="../app/view/usbselectview.cpp" line="158"/>
         <source>Back</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Tilbage</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Format Partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Formatér Partition</translation>
     </message>
 </context>
 </TS>

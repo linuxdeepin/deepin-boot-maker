@@ -6,17 +6,17 @@
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="20"/>
         <source>Disk Format Error: Please reformat it or disable &quot;Auto scan USB storage devices&quot; in Security Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Σφάλμα τύπου δίσκου: Παρακαλώ τον ανανέωση ή απενεργοποιήστε την «Αυτόματη αναζήτηση συσκευών USB αποθήκευσης» στο Κέντρο Ασφαλείας</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="23"/>
         <source>Disk Format Error: Please reformat it</source>
-        <translation type="unfinished"></translation>
+        <translation>Σφάλμα τύπου δίσκου: Παρακαλώ τον ανανέωση</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="28"/>
         <source>Insufficient disk Space: Ensure that the disk has enough free space</source>
-        <translation type="unfinished"></translation>
+        <translation>Ανεπαρκής χώρος δίσκου: Ελέγξτε ότι ο δίσκος έχει αρκετό ελεύθερο χώρο</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="31"/>
@@ -39,12 +39,12 @@
     <message>
         <location filename="../app/bmwindow.cpp" line="62"/>
         <source>Boot Maker is a simple tool to write system image files into USB flash drives and other media.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ο Boot Maker είναι ένας απλός εργαλειοκατασκευαστής για την εγγραφή αρχείων εικόνας συστήματος σε κάρτες USB και άλλα μέσα.</translation>
     </message>
     <message>
         <location filename="../app/bmwindow.cpp" line="64"/>
         <source>Boot Maker</source>
-        <translation type="unfinished"></translation>
+        <translation>Φορτωτής Εκκίνησης</translation>
     </message>
 </context>
 <context>
@@ -63,7 +63,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="99"/>
         <source>Drag an ISO image file here</source>
-        <translation type="unfinished"></translation>
+        <translation>Σύρετε ένα αρχείο ISO εδώ</translation>
     </message>
     <message>
         <location filename="../app/view/isoselectview.cpp" line="156"/>
@@ -73,7 +73,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="174"/>
         <source>Illegal ISO image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ανεπιτρεπτό αρχείο ISO</translation>
     </message>
     <message>
         <location filename="../app/view/isoselectview.cpp" line="211"/>
@@ -83,7 +83,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="338"/>
         <source>Detecting ISO file, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Ανίχνευση αρχείου ISO, παρακαλώ περιμένετε...</translation>
     </message>
 </context>
 <context>
@@ -91,12 +91,12 @@
     <message>
         <location filename="../app/view/progressview.cpp" line="34"/>
         <source>Burning</source>
-        <translation type="unfinished"></translation>
+        <translation>Καύση</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="46"/>
         <source>Burning, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Καύση, παρακαλώ περιμένετε...</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="54"/>
@@ -107,7 +107,7 @@
         <location filename="../app/view/progressview.cpp" line="68"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Ακύρωση</translation>
+        <translation>Άκυρο</translation>
     </message>
 </context>
 <context>
@@ -127,7 +127,7 @@
     <message>
         <location filename="../app/main.cpp" line="61"/>
         <source>Boot Maker</source>
-        <translation type="unfinished"></translation>
+        <translation>Φορτωτής Εκκίνησης</translation>
     </message>
 </context>
 <context>
@@ -146,7 +146,7 @@
         <location filename="../app/view/resultview.cpp" line="78"/>
         <source>Done</source>
         <comment>button</comment>
-        <translation type="unfinished">Τέλος</translation>
+        <translation>Τέλος</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="152"/>
@@ -161,18 +161,18 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="176"/>
         <source>After-Sale Services</source>
-        <translation type="unfinished"></translation>
+        <translation>Υπηρεσίες Μετά την Πώληση</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="189"/>
         <source>Close</source>
         <comment>button</comment>
-        <translation type="unfinished">Κλείσιμο</translation>
+        <translation>Κλείσιμο</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="197"/>
         <source>Sorry, process failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Λυπάμαι, το διαδικαστικό πρόγραμμα απέτυχε</translation>
     </message>
 </context>
 <context>
@@ -180,7 +180,7 @@
     <message>
         <location filename="../app/view/unmountusbview.cpp" line="17"/>
         <source>Verifying data and safely removing the media, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Επιβεβαίωση δεδομένων και ασφαλής αποσύρεση του μέσου, παρακαλώ περιμένετε...</translation>
     </message>
 </context>
 <context>
@@ -188,67 +188,67 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="75"/>
         <source>Select a partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Επιλέξτε μια διαμέριση</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="100"/>
         <source>Format the partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Φόρματ της διαμέρισης</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="137"/>
         <source>No disk available</source>
-        <translation type="unfinished"></translation>
+        <translation>Δεν υπάρχει δίσκος διαθέσιμος</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="154"/>
         <source>Start</source>
-        <translation type="unfinished"></translation>
+        <translation>Έναρξη</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="158"/>
         <source>Back</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Πίσω</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="215"/>
         <source>Formatting will erase all data on the partition, but can increase the success rate, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Το φόρματ θα διαγράψει όλα τα δεδομένα από τη διαμέριση, αλλά μπορεί να αυξήσει την επιτυχία, παρακαλώ επιβεβαίωση πριν επεξεργαστείτε</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Format Partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Φόρματ Διαμέρισης</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Έχετε επιλέξει το αρχείο ISO σε αυτήν την κάρτα USB. Το φόρματ θα διαγράψει όλα τα αρχεία σας. Παρακαλώ επιλέξτε ξανά το αρχείο εικόνας ή ακυρώστε το φόρματ.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="353"/>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Formatting the partition will overwrite all data, please have a backup before proceeding.</source>
-        <translation type="unfinished"></translation>
+        <translation>Το φόρματ της διαμέρισης θα καταστρέψει όλα τα δεδομένα. Παρακαλώ κάντε αντίγραφο ασφαλείας πριν επεξεργαστείτε.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Ακύρωση</translation>
+        <translation>Άκυρο</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="376"/>
         <source>Disk Format Error: Please format the partition with FAT32</source>
-        <translation type="unfinished"></translation>
+        <translation>Σφάλμα τύπου δίσκου: Παρακαλώ τον ανανέωση της διαμέρισης με τύπο FAT32</translation>
     </message>
 </context>
 </TS>

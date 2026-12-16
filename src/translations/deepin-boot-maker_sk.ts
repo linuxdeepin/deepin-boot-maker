@@ -6,17 +6,17 @@
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="20"/>
         <source>Disk Format Error: Please reformat it or disable &quot;Auto scan USB storage devices&quot; in Security Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba formátu disku: Preformátujte ho alebo zakážte „Automatické skenovanie úložných zariadení USB“ v Centre zabezpečenia</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="23"/>
         <source>Disk Format Error: Please reformat it</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba formátu disku: Preformátujte ho</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="28"/>
         <source>Insufficient disk Space: Ensure that the disk has enough free space</source>
-        <translation type="unfinished"></translation>
+        <translation>Nedostatok miesta na disku: Skontrolujte, či je na disku dostatok voľného miesta</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="31"/>
@@ -39,7 +39,7 @@
     <message>
         <location filename="../app/bmwindow.cpp" line="62"/>
         <source>Boot Maker is a simple tool to write system image files into USB flash drives and other media.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boot Maker je jednoduchý nástroj na zapisovanie obrazových súborov systému na USB flash disky a iné médiá.</translation>
     </message>
     <message>
         <location filename="../app/bmwindow.cpp" line="64"/>
@@ -73,7 +73,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="174"/>
         <source>Illegal ISO image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Ilegálny obrazový súbor ISO</translation>
     </message>
     <message>
         <location filename="../app/view/isoselectview.cpp" line="211"/>
@@ -83,7 +83,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="338"/>
         <source>Detecting ISO file, please wait...</source>
-        <translation></translation>
+        <translation>Zisťuje sa súbor ISO, čakajte...</translation>
     </message>
 </context>
 <context>
@@ -107,7 +107,7 @@
         <location filename="../app/view/progressview.cpp" line="68"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Zrušiť</translation>
+        <translation>Zrušiť</translation>
     </message>
 </context>
 <context>
@@ -146,7 +146,7 @@
         <location filename="../app/view/resultview.cpp" line="78"/>
         <source>Done</source>
         <comment>button</comment>
-        <translation type="unfinished">Hotovo</translation>
+        <translation>Dokončené</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="152"/>
@@ -161,13 +161,13 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="176"/>
         <source>After-Sale Services</source>
-        <translation type="unfinished"></translation>
+        <translation>Po predajové služby</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="189"/>
         <source>Close</source>
         <comment>button</comment>
-        <translation type="unfinished">Zavrieť</translation>
+        <translation>Zatvoriť</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="197"/>
@@ -180,7 +180,7 @@
     <message>
         <location filename="../app/view/unmountusbview.cpp" line="17"/>
         <source>Verifying data and safely removing the media, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Overenie dát a bezpečné odpojenie média, prosím čakajte...</translation>
     </message>
 </context>
 <context>
@@ -188,12 +188,12 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="75"/>
         <source>Select a partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Vyberte oddiel</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="100"/>
         <source>Format the partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Formátujte oddiel</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="154"/>
@@ -203,35 +203,35 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="215"/>
         <source>Formatting will erase all data on the partition, but can increase the success rate, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Formátovanie vymaže všetky dáta na oddiele, ale môže zvýšiť úspešnosť, prosím potvrďte pred pokračovaním</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Vybrali ste ISO súbor v tomto USB flash disk. Formátovanie ho vymaže. Prosím, vyberte si znovu súbor alebo zrušte formátovanie.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="353"/>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished">Ok</translation>
+        <translation>OK</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Formatting the partition will overwrite all data, please have a backup before proceeding.</source>
-        <translation type="unfinished"></translation>
+        <translation>Formátovanie oddielu prepíše všetky dáta. Prosím, urobte zálohu pred pokračovaním.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Zrušiť</translation>
+        <translation>Zrušiť</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="376"/>
         <source>Disk Format Error: Please format the partition with FAT32</source>
-        <translation type="unfinished"></translation>
+        <translation>Chyba formátu disku: Prosím, formátujte oddiel s FAT32</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="137"/>
@@ -242,13 +242,13 @@
         <location filename="../app/view/usbselectview.cpp" line="158"/>
         <source>Back</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Späť</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Format Partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Formátujte oddiel</translation>
     </message>
 </context>
 </TS>

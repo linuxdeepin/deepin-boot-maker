@@ -6,17 +6,17 @@
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="20"/>
         <source>Disk Format Error: Please reformat it or disable &quot;Auto scan USB storage devices&quot; in Security Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Грешка във форматиране на диска: Моля, форматирай го отново или деактивирай "Автоскануване на USB съхранение" в Сигурността</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="23"/>
         <source>Disk Format Error: Please reformat it</source>
-        <translation type="unfinished"></translation>
+        <translation>Грешка във форматиране на диска: Моля, форматирай го отново</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="28"/>
         <source>Insufficient disk Space: Ensure that the disk has enough free space</source>
-        <translation type="unfinished"></translation>
+        <translation>Недостатъчно пространство на диска: Уверете се, че диска има достатъчно свободно пространство</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="31"/>
@@ -39,12 +39,12 @@
     <message>
         <location filename="../app/bmwindow.cpp" line="62"/>
         <source>Boot Maker is a simple tool to write system image files into USB flash drives and other media.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boot Maker е прост инструмент за записване на системни образи в USB флеш носители и други носители.</translation>
     </message>
     <message>
         <location filename="../app/bmwindow.cpp" line="64"/>
         <source>Boot Maker</source>
-        <translation type="unfinished"></translation>
+        <translation>Boot Maker</translation>
     </message>
 </context>
 <context>
@@ -63,7 +63,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="99"/>
         <source>Drag an ISO image file here</source>
-        <translation type="unfinished"></translation>
+        <translation>Потеглете ISO файл тук</translation>
     </message>
     <message>
         <location filename="../app/view/isoselectview.cpp" line="156"/>
@@ -73,7 +73,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="174"/>
         <source>Illegal ISO image file</source>
-        <translation type="unfinished"></translation>
+        <translation>Незаконен ISO файл</translation>
     </message>
     <message>
         <location filename="../app/view/isoselectview.cpp" line="211"/>
@@ -83,7 +83,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="338"/>
         <source>Detecting ISO file, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Идентифициране на ISO файл, моля, изчакайте...</translation>
     </message>
 </context>
 <context>
@@ -91,12 +91,12 @@
     <message>
         <location filename="../app/view/progressview.cpp" line="34"/>
         <source>Burning</source>
-        <translation type="unfinished"></translation>
+        <translation>Записване</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="46"/>
         <source>Burning, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Записване, моля, изчакайте...</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="54"/>
@@ -107,7 +107,7 @@
         <location filename="../app/view/progressview.cpp" line="68"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Отказ</translation>
+        <translation>Отказ</translation>
     </message>
 </context>
 <context>
@@ -127,7 +127,7 @@
     <message>
         <location filename="../app/main.cpp" line="61"/>
         <source>Boot Maker</source>
-        <translation type="unfinished"></translation>
+        <translation>Boot Maker</translation>
     </message>
 </context>
 <context>
@@ -146,7 +146,7 @@
         <location filename="../app/view/resultview.cpp" line="78"/>
         <source>Done</source>
         <comment>button</comment>
-        <translation type="unfinished">Готово</translation>
+        <translation>Приключено</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="152"/>
@@ -161,18 +161,18 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="176"/>
         <source>After-Sale Services</source>
-        <translation type="unfinished"></translation>
+        <translation>Послeпродажни услуги</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="189"/>
         <source>Close</source>
         <comment>button</comment>
-        <translation type="unfinished">Затваряне</translation>
+        <translation>Затваряне</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="197"/>
         <source>Sorry, process failed</source>
-        <translation type="unfinished"></translation>
+        <translation>Извинете, процесът е провален</translation>
     </message>
 </context>
 <context>
@@ -180,7 +180,7 @@
     <message>
         <location filename="../app/view/unmountusbview.cpp" line="17"/>
         <source>Verifying data and safely removing the media, please wait...</source>
-        <translation type="unfinished"></translation>
+        <translation>Проверка на данните и безопасно изтриване на носителя, моля, изчакайте...</translation>
     </message>
 </context>
 <context>
@@ -188,67 +188,67 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="75"/>
         <source>Select a partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Изберете раздел</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="100"/>
         <source>Format the partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Форматирайте раздела</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="137"/>
         <source>No disk available</source>
-        <translation type="unfinished"></translation>
+        <translation>Няма наличен дисков</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="154"/>
         <source>Start</source>
-        <translation type="unfinished"></translation>
+        <translation>Старт</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="158"/>
         <source>Back</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>Обратно</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="215"/>
         <source>Formatting will erase all data on the partition, but can increase the success rate, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>Форматирането ще изтрие всички данни на раздела, но може да повиши вероятността за успех, моля, потвърдете преди да продължите</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Format Partition</source>
-        <translation type="unfinished"></translation>
+        <translation>Форматиране на раздел</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Избрахте ISO файл в този USB флеш носител. Форматирането ще изтрие всички ваши файлове. Моля, изберете отново изображението или откажете форматирането.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="353"/>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>ОК</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Formatting the partition will overwrite all data, please have a backup before proceeding.</source>
-        <translation type="unfinished"></translation>
+        <translation>Форматирането на раздела ще преписва всички данни, моля, направете резервна копие преди да продължите.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">Отказ</translation>
+        <translation>Отказ</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="376"/>
         <source>Disk Format Error: Please format the partition with FAT32</source>
-        <translation type="unfinished"></translation>
+        <translation>Грешка във форматиране на диска: Моля, форматирайте раздела с FAT32</translation>
     </message>
 </context>
 </TS>
