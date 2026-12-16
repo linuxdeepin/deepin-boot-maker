@@ -6,7 +6,7 @@
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="20"/>
         <source>Disk Format Error: Please reformat it or disable &quot;Auto scan USB storage devices&quot; in Security Center</source>
-        <translation type="unfinished"></translation>
+        <translation>Datenträgerformatierungsfehler: Bitte erneut formatieren oder 'Auto Scan USB-Speichergeräte' im Sicherheitscenter ausschalten</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="23"/>
@@ -16,7 +16,7 @@
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="28"/>
         <source>Insufficient disk Space: Ensure that the disk has enough free space</source>
-        <translation type="unfinished"></translation>
+        <translation>Speicherplatz des Datenträgers reicht nicht aus. Stellen Sie ausreichenden Speicherplatz auf dem Datenträger sicher</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="31"/>
@@ -39,7 +39,7 @@
     <message>
         <location filename="../app/bmwindow.cpp" line="62"/>
         <source>Boot Maker is a simple tool to write system image files into USB flash drives and other media.</source>
-        <translation type="unfinished"></translation>
+        <translation>Boot Maker ist ein einfaches Werkzeug um System-Images auf USB-Flash-Speichersticks oder andere Medien zu schreiben</translation>
     </message>
     <message>
         <location filename="../app/bmwindow.cpp" line="64"/>
@@ -215,7 +215,7 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Sie haben das ISO-Image auf diesem USB-Stick ausgewählt. Das Formatieren wird alle Daten darauf löschen. Bitte wählen Sie diese Image-Datei erneut aus oder brechen Sie das Formatieren ab.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>

@@ -6,17 +6,17 @@
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="20"/>
         <source>Disk Format Error: Please reformat it or disable &quot;Auto scan USB storage devices&quot; in Security Center</source>
-        <translation type="unfinished"></translation>
+        <translation>خطأ في تهيئة القرص: يرجى إعادة تهيئته أو تعطيل "الفحص التلقائي لمحركات التخزين USB" في مركز الأمان</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="23"/>
         <source>Disk Format Error: Please reformat it</source>
-        <translation type="unfinished"></translation>
+        <translation>خطأ في تهيئة القرص: يرجى إعادة تهيئته</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="28"/>
         <source>Insufficient disk Space: Ensure that the disk has enough free space</source>
-        <translation type="unfinished"></translation>
+        <translation>مساحة القرص غير كافية: تأكد من أن القرص لديه مساحة فارغة كافية</translation>
     </message>
     <message>
         <location filename="../libdbm/backend/bmhandler.cpp" line="31"/>
@@ -39,7 +39,7 @@
     <message>
         <location filename="../app/bmwindow.cpp" line="62"/>
         <source>Boot Maker is a simple tool to write system image files into USB flash drives and other media.</source>
-        <translation type="unfinished"></translation>
+        <translation>محرك الإقلاع هو أداة بسيطة لكتابة ملفات صور النظام في محركات أقراص فلاش USB وغيرها من الوسائط.</translation>
     </message>
     <message>
         <location filename="../app/bmwindow.cpp" line="64"/>
@@ -107,7 +107,7 @@
         <location filename="../app/view/progressview.cpp" line="68"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">إلغاء</translation>
+        <translation>إلغاء</translation>
     </message>
 </context>
 <context>
@@ -146,7 +146,7 @@
         <location filename="../app/view/resultview.cpp" line="78"/>
         <source>Done</source>
         <comment>button</comment>
-        <translation type="unfinished">تم</translation>
+        <translation>تم</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="152"/>
@@ -161,13 +161,13 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="176"/>
         <source>After-Sale Services</source>
-        <translation type="unfinished"></translation>
+        <translation>خدمات ما بعد البيع</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="189"/>
         <source>Close</source>
         <comment>button</comment>
-        <translation type="unfinished">إغلاق</translation>
+        <translation>إغلاق</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="197"/>
@@ -188,12 +188,12 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="75"/>
         <source>Select a partition</source>
-        <translation type="unfinished"></translation>
+        <translation>اختر قسمًا</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="100"/>
         <source>Format the partition</source>
-        <translation type="unfinished"></translation>
+        <translation>تحويل قسم إلى FAT32</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="154"/>
@@ -203,35 +203,35 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="215"/>
         <source>Formatting will erase all data on the partition, but can increase the success rate, please confirm before proceeding</source>
-        <translation type="unfinished"></translation>
+        <translation>سيؤدي التنسيق إلى محو جميع البيانات الموجودة على القرص، ولكن يمكن زيادة معدل النجاح، يرجى التأكيد قبل المتابعة</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>لقد تم اختيار ملف من صيغة ISO في محرك الأقراص USB هذا. تؤدي إعادة التهيئة إلى حذف جميع ملفاتك. يرجى إعادة اختيار ملف من صيغة ISO أو إلغاء عملية إعادة التهيئة.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="353"/>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>OK</source>
         <comment>button</comment>
-        <translation type="unfinished">موافق</translation>
+        <translation>حسناً</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Formatting the partition will overwrite all data, please have a backup before proceeding.</source>
-        <translation type="unfinished"></translation>
+        <translation>سيقوم بتجاوز جميع البيانات الموجودة على القرص، يرجى عمل نسخة احتياطية قبل المتابعة.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
         <source>Cancel</source>
         <comment>button</comment>
-        <translation type="unfinished">إلغاء</translation>
+        <translation>إلغاء</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="376"/>
         <source>Disk Format Error: Please format the partition with FAT32</source>
-        <translation type="unfinished"></translation>
+        <translation>خطأ في تهيئة القرص: يرجى تهيئة قسم باستخدام FAT32</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="137"/>
@@ -242,13 +242,13 @@
         <location filename="../app/view/usbselectview.cpp" line="158"/>
         <source>Back</source>
         <comment>button</comment>
-        <translation type="unfinished"></translation>
+        <translation>رجوع</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <location filename="../app/view/usbselectview.cpp" line="358"/>
         <source>Format Partition</source>
-        <translation type="unfinished"></translation>
+        <translation>تحويل قسم</translation>
     </message>
 </context>
 </TS>

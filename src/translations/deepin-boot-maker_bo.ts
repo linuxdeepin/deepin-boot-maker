@@ -215,7 +215,7 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>ཁྱེད་ཀྱིས་ USB དྲན་ཆས་འདིའི་ནང་གི་ ISO པར་རིས་འདེམས་ཟིན། རྣམ་གཞག་བསྒྱུར་ན་ཁྱེད་ཀྱི་ཡིག་ཆ་ཚང་མ་བསུབ་རྒྱུ་ཡིན། པར་རིས་ཡིག་ཆ་གཞན་ཞིག་བསྐྱར་འདེམས་རོགས་སམ་རྣམ་གཞག་བསྒྱུར་བ་འདོར་རོགས།</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>

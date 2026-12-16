@@ -215,7 +215,7 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="352"/>
         <source>You have selected the ISO image in this USB flash drive. Formatting it will erase all your files. Please reselect the image file or cancel the formatting.</source>
-        <translation type="unfinished"></translation>
+        <translation>Az USB meghajtón található képfájlt választotta. A formázás az összes fájlt törli a meghajtóról. Kérjük válassza ki újra a képfájlt, vagy törölje a formázást.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="359"/>
