@@ -52,7 +52,7 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="99"/>
         <source>Drag an ISO image file here</source>
-        <translation>1111</translation>
+        <translation>اسحب ملف صورة ISO إلى هنا</translation>
     </message>
     <message>
         <location filename="../app/view/isoselectview.cpp" line="111"/>
@@ -78,12 +78,12 @@
     <message>
         <location filename="../app/view/isoselectview.cpp" line="174"/>
         <source>Illegal ISO image file</source>
-        <translation>1111</translation>
+        <translation>ملف صورة ISO غير صالح</translation>
     </message>
     <message>
         <location filename="../app/view/isoselectview.cpp" line="338"/>
         <source>Detecting ISO file, please wait...</source>
-        <translation>1111</translation>
+        <translation>جارٍ اكتشاف ملف ISO، يرجى الانتظار...</translation>
     </message>
 </context>
 <context>
@@ -193,7 +193,7 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="100"/>
         <source>Format the partition</source>
-        <translation>تحويل قسم إلى FAT32</translation>
+        <translation>تهيئة القسم</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="154"/>
@@ -236,7 +236,7 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="137"/>
         <source>No disk available</source>
-        <translation>1111</translation>
+        <translation>لا يوجد قرص متاح</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="158"/>
