@@ -91,12 +91,12 @@
     <message>
         <location filename="../app/view/progressview.cpp" line="34"/>
         <source>Burning</source>
-        <translation>Зураг нь дамжуулах</translation>
+        <translation>Бичиж байна</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="46"/>
         <source>Burning, please wait...</source>
-        <translation>Зураг нь дамжуулах, баяртай захиалга</translation>
+        <translation>Бичиж байна, түр хүлээнэ үү...</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="54"/>
@@ -180,7 +180,7 @@
     <message>
         <location filename="../app/view/unmountusbview.cpp" line="17"/>
         <source>Verifying data and safely removing the media, please wait...</source>
-        <translation>Хэрэглэгдэхүүнгийн үнэн зөв байдалыг шалгаж, бүрэн ашиглаж байхдаа дараах ашиглаж болохыг бүрэн ашиглаж байна, баяртай захиалга</translation>
+        <translation>Өгөгдлийг шалгаж, зөөвөрлөх орчинг аюулгүйгээр салгаж байна, түр хүлээнэ үү...</translation>
     </message>
 </context>
 <context>
