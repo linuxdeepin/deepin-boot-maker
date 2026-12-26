@@ -89,7 +89,7 @@
     <message>
         <location filename="../app/view/progressview.cpp" line="34"/>
         <source>Burning</source>
-        <translation>Skriver</translation>
+        <translation>Skriver avbildningen</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="46"/>
@@ -99,7 +99,7 @@
     <message>
         <location filename="../app/view/progressview.cpp" line="54"/>
         <source>Do not remove the disk or shut down the computer during the process</source>
-        <translation>Ta inte bort disken och stäng inte av datorn medan processen pågår</translation>
+        <translation>Koppla inte från enheten och stäng inte av datorn medan processen pågår</translation>
     </message>
     <message>
         <location filename="../app/view/progressview.cpp" line="68"/>
@@ -113,13 +113,13 @@
     <message>
         <location filename="../libdbm/util/deviceinfo.h" line="23"/>
         <source>Removable Disk</source>
-        <translation>Flyttbar disk</translation>
+        <translation>Borttagbar disk</translation>
     </message>
     <message>
         <location filename="../libdbm/util/utils.cpp" line="227"/>
         <location filename="../libdbm/util/utils.cpp" line="396"/>
         <source>Removable disk</source>
-        <translation>Flyttbar disk</translation>
+        <translation>Borttagbar disk</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="105"/>
@@ -148,7 +148,7 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="174"/>
         <source>The error log will be uploaded automatically with the feedback. We cannot improve without your feedback</source>
-        <translation>Felloggen laddas upp automatiskt tillsammans med din återkoppling. Vi behöver din återkoppling för att kunna förbättra programmet.</translation>
+        <translation>Felloggen laddas upp automatiskt tillsammans med din återkoppling. Vi kan inte förbättra programmet utan din återkoppling</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="175"/>
