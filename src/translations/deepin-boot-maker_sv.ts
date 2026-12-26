@@ -113,13 +113,13 @@
     <message>
         <location filename="../libdbm/util/deviceinfo.h" line="23"/>
         <source>Removable Disk</source>
-        <translation>Flyttbar disk</translation>
+        <translation>Borttagbar disk</translation>
     </message>
     <message>
         <location filename="../libdbm/util/utils.cpp" line="227"/>
         <location filename="../libdbm/util/utils.cpp" line="396"/>
         <source>Removable disk</source>
-        <translation>Flyttbar disk</translation>
+        <translation>Borttagbar disk</translation>
     </message>
     <message>
         <location filename="../app/main.cpp" line="105"/>
