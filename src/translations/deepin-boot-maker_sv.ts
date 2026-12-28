@@ -177,7 +177,7 @@
     <message>
         <location filename="../app/view/unmountusbview.cpp" line="17"/>
         <source>Verifying data and safely removing the media, please wait...</source>
-        <translation>Verifierar data och matar säkert ut lagringsmediet. Vänta…</translation>
+        <translation>Verifierar data och tar säkert bort lagringsmediet. Vänta…</translation>
     </message>
 </context>
 <context>
