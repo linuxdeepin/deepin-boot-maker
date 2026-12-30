@@ -137,7 +137,7 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="52"/>
         <source>Successful</source>
-        <translation>Klart</translation>
+        <translation>Lyckades</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="79"/>
@@ -158,7 +158,7 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="198"/>
         <source>After-Sale Services</source>
-        <translation>Eftermarknadstjänster</translation>
+        <translation>Service och support</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="213"/>
