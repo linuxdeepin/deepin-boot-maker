@@ -148,7 +148,7 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="174"/>
         <source>The error log will be uploaded automatically with the feedback. We cannot improve without your feedback</source>
-        <translation>Felloggen laddas upp automatiskt tillsammans med din återkoppling. Vi kan inte förbättra programmet utan din återkoppling</translation>
+        <translation>Felloggen laddas upp automatiskt tillsammans med din återkoppling. Vi kan inte förbättra programmet utan din återkoppling.</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="175"/>
@@ -158,7 +158,7 @@
     <message>
         <location filename="../app/view/resultview.cpp" line="198"/>
         <source>After-Sale Services</source>
-        <translation>Eftermarknadsservice</translation>
+        <translation>Service och support</translation>
     </message>
     <message>
         <location filename="../app/view/resultview.cpp" line="213"/>
@@ -177,7 +177,7 @@
     <message>
         <location filename="../app/view/unmountusbview.cpp" line="17"/>
         <source>Verifying data and safely removing the media, please wait...</source>
-        <translation>Verifierar data och matar säkert ut lagringsmediet. Vänta…</translation>
+        <translation>Verifierar data och tar säkert bort lagringsmediet. Vänta…</translation>
     </message>
 </context>
 <context>
@@ -200,7 +200,7 @@
     <message>
         <location filename="../app/view/usbselectview.cpp" line="223"/>
         <source>Formatting will erase all data on the partition, but can increase the success rate, please confirm before proceeding</source>
-        <translation>Formateringen raderar alla data på partitionen men kan öka sannolikheten för att åtgärden lyckas. Bekräfta innan du fortsätter</translation>
+        <translation>Formateringen raderar alla data på partitionen men kan öka sannolikheten för att åtgärden lyckas. Bekräfta innan du fortsätter.</translation>
     </message>
     <message>
         <location filename="../app/view/usbselectview.cpp" line="378"/>
